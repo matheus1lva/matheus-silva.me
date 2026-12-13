@@ -9,8 +9,8 @@ import ThemeSwitch from './ThemeSwitch'
 const LayoutWrapper = ({ children }) => {
   return (
     <SectionContainer>
-      <div className="flex h-screen flex-col justify-between">
-        <header className="flex items-center justify-between py-8">
+      <div className="flex min-h-screen flex-col justify-between">
+        <header className="sticky top-0 z-40 -mx-4 flex items-center justify-between bg-white/80 px-4 py-5 backdrop-blur dark:bg-gray-900/80 sm:-mx-6 sm:px-6 xl:-mx-4 xl:px-4">
           <div>
             <Link href="/" aria-label={siteMetadata.headerTitle}>
               <div className="flex items-center justify-between">

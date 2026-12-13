@@ -1,34 +1,37 @@
 ---
 name: Matheus Silva
 avatar: /static/images/avatar.jpg
-occupation: Staff Software Engineer
+occupation: Staff Software Engineer · Tech Lead
+company: Stord (via X-Team)
 twitter: https://twitter.com/matheus1lva
 linkedin: https://www.linkedin.com/in/matheusgsilva/
 github: https://github.com/matheus1lva
 ---
 
-# Matheus Silva - About
+I'm a software engineer from Brazil, working remotely, with more than 15 years of building backend and frontend systems. I care about the part of the job that happens after the demo: the system that has to keep working on a warehouse floor at 3 a.m., the migration that can't take anything down, the screen an operator stares at all shift.
 
-## Who am i
+## What I do now
 
-I'm a open source oriented developer, i tend to whatever i do think about others first and think if anything that can be done can be open sourced. Since the beginning this made me grow so much! I was capable of learning best practices in all scenarios, new tools, new ways of coding! Everything! The way that a product and a project should grow is end user first!
+I'm the tech lead for the Labor Management System at [Stord](https://www.stord.com), through X-Team. It connects warehouse activity, employee time, productivity and billing. The backend is Elixir and Phoenix, the frontend is React and TypeScript. Before that I spent a year on Stord's Warehouse Management System: cycle counting, replenishment, decanting and packing.
 
-## Side interests
+## Where I've been
 
-Apart from tech i'm also into crypto, including defi, yield farm, and everything related to blockchains! I'm currently learning react-native and solidty/web3js side by side on a side projetct i'm developing! This is being done in cooperation with a friend designer! We aim to deliver some really good UX and a product that actually works. We used our own needs and some friends opinions to shape up the interactions and features!
+- **Ikon Technologies**: IoT vehicle tracking for automotive dealers. A high-frequency telemetry pipeline on AWS IoT Core, Kinesis and Lambda, TimescaleDB and GraphQL.
+- **Magic Eden**: the Polygon NFT marketplace and backend work for blockchain integrations.
+- **iFood**: checkout and payments on the main website, plus tooling for a codebase shared by many teams.
+- **JetBridge AI**: AWS infrastructure and Go microservices, with OpenTelemetry for observability.
+- **RealAdvisor**: tech lead for a real estate marketplace expanding across Europe and the US.
 
-## Socials
+The [resume](/resume) has the full list.
 
-[GitHub](https://github.com/matheus1lva)
-[LinkedIn](https://www.linkedin.com/in/matheusgsilva)
-[Twitter](https://twitter.com/matheus1lva)
+## What I build on the side
+
+Lately, native tools in Rust. [Vigia](https://vigia.matheus-silva.com) is a macOS dashboard for security cameras. Its rewrite cut memory to about a tenth of the previous version. I write about that kind of work on the [blog](/blog).
 
 ## Talks
 
-### Webpack and the state of bundlers - ReactConfBR
+- _Webpack and the state of bundlers_, React Conf BR.
 
-**Embed YouTube video not possible in markdown**
+## Elsewhere
 
-## Resume
-
-See the full [resume](/resume).
+[GitHub](https://github.com/matheus1lva) · [LinkedIn](https://www.linkedin.com/in/matheusgsilva) · [Twitter](https://twitter.com/matheus1lva)

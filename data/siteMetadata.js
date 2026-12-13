@@ -2,7 +2,8 @@ const siteMetadata = {
   title: 'Matheus Silva',
   author: 'Matheus Silva',
   headerTitle: 'Matheus Silva',
-  description: 'Software engineer writing about frontend tooling, bundlers, React and web3.',
+  description:
+    'Staff software engineer and tech lead. Writing about Elixir, TypeScript, Rust, performance and shipping software.',
   language: 'en-us',
   theme: 'system', // system, dark or light
   siteUrl: 'https://matheus-silva.com',

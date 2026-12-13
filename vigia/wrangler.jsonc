@@ -1,0 +1,8 @@
+{
+  "name": "vigia-landing",
+  "account_id": "b88220faa66cdeffc28627e6dedcc9e3",
+  "compatibility_date": "2026-12-01",
+  "assets": { "directory": "./dist" },
+  "routes": [{ "pattern": "vigia.matheus-silva.com", "custom_domain": true }],
+  "workers_dev": false
+}

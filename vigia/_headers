@@ -1,0 +1,3 @@
+/download/*
+  Content-Disposition: attachment; filename="Vigia.dmg"
+  Cache-Control: public, max-age=300
